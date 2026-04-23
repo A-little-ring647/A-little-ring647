@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hey! 👋
 
-<!--
-**A-little-ring647/A-little-ring647** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **A-little-ring647**, a coffee to code converter.
 
-Here are some ideas to get you started:
+## About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎯 Goal: ship something useful every week
+- 📚 Reading the source is the best documentation
+
+## Tech
+
+`Go` `GraphQL` `Dart` `Kotlin` `gRPC` `WebGL`
+
+---
+
+_Refactor often._
